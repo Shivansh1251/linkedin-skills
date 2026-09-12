@@ -1,13 +1,13 @@
 {
   "name": "linkedin-skills",
   "description": "11 Claude Code and Codex skills for LinkedIn marketing: post writing, comment drafting, reply handler, hook extractor, humanizer (rewrite + audit + emoji + detector + rules sub-tools), profile optimizer, content planner, content repurposer, employee advocacy, thread monitor (author replies), engager analytics (likers + commenters ICP segmentation).",
-  "version": "1.0.36",
+  "version": "1.0.37",
   "author": {
-    "name": "Serge Bulaev",
-    "url": "https://github.com/sergebulaev"
+    "name": "Shivansh Garg",
+    "url": "https://github.com/shivansh1251"
   },
   "license": "MIT",
-  "homepage": "https://github.com/sergebulaev/linkedin-skills",
+  "homepage": "https://github.com/shivansh1251/linkedin-skills",
   "keywords": [
     "linkedin",
     "marketing",

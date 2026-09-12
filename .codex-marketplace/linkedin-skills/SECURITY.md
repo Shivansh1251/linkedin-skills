@@ -18,8 +18,8 @@ mishandles credentials, or an unsafe command pattern), please report it
 privately:
 
 - **Preferred:** open a private report via
-  [GitHub Security Advisories](https://github.com/sergebulaev/linkedin-skills/security/advisories/new)
-- **Alternative:** email `s@bulaev.org` with subject `[SECURITY] linkedin-skills`
+  [GitHub Security Advisories](https://github.com/shivansh1251/linkedin-skills/security/advisories/new)
+- **Alternative:** email `shivanshgarg2005@gmail.com` with subject `[SECURITY] linkedin-skills`
 
 Please include:
 
