@@ -16,7 +16,7 @@
 
 **Claude skills for LinkedIn.** 11 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required.
 
-> **On another platform too?** The same team ships matching marketing skill bundles for [X (Twitter)](https://github.com/shivansh1251/x-skills) · [Instagram](https://github.com/shivansh1251/instagram-skills) · [YouTube](https://github.com/shivansh1251/youtube-skills) · [TikTok](https://github.com/shivansh1251/tiktok-skills) · [Threads](https://github.com/shivansh1251/threads-skills) · [Facebook](https://github.com/shivansh1251/facebook-skills). Same voice engine, same approve-before-publish flow.
+> **On another platform too?** Related marketing skill bundles are available for [X (Twitter)](https://github.com/shivansh1251/x-skills) · [Instagram](https://github.com/shivansh1251/instagram-skills) · [YouTube](https://github.com/shivansh1251/youtube-skills) · [TikTok](https://github.com/shivansh1251/tiktok-skills) · [Threads](https://github.com/shivansh1251/threads-skills) · [Facebook](https://github.com/shivansh1251/facebook-skills). Same voice engine, same approve-before-publish flow.
 
 ## Install
 
@@ -360,19 +360,13 @@ python lib/url_parser.py "https://www.linkedin.com/posts/<author-handle>_activit
 - [360Brew paper](https://arxiv.org/abs/2501.16450) — LinkedIn's ranking foundation model
 - [AuthoredUp 2026 reach data](https://authoredup.com/) — format-level reach benchmarks
 
-## Who builds this
+## Upstream and maintenance
 
-These skills come out of [Creative Content Crafts](https://cccrafts.ai), an engineering company. We build the machinery underneath a company's public voice: ICP parsing, engagement systems, content guardrails, and posting infrastructure. We do not sell the words themselves.
-
-We call that layer **content engineering**. Writing collapsed to the price of a chat subscription. What stayed valuable is everything below it: pulling every post your market wrote this week, keeping a live list of the people who matter, engaging on it daily with judgment in the loop, and catching the risky drafts before the platform does.
-
-On LinkedIn specifically, that is the whole job. We are engineers of LinkedIn growth, not a ghostwriting agency.
-
-This repo is the thin top layer of that stack, open-sourced. The engine underneath is what we build for clients.
+This repository is based on [Sergey Bulaev’s original linkedin-skills project](https://github.com/sergebulaev/linkedin-skills), created at [Creative Content Crafts](https://cccrafts.ai). Shivansh Garg maintains this version, including dependency updates.
 
 ## License
 
-MIT. Powered by [Publora](https://publora.com).
+[MIT](LICENSE). The license retains the original upstream copyright notice. Powered by [Publora](https://publora.com).
 
 ## Related open-source skill bundles
 
